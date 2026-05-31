@@ -1,0 +1,86 @@
+<script>
+
+/*presentación*/
+document.write("Hola, mi nombre es Genesis Heli Martinez Barrios");
+document.write("<br>");
+document.write("Estudiante de Diseño Gráfico y Animacion Digital");
+document.write("<br>");
+document.write("<br>");
+document.write("Calculo de áreas y perímetros");
+document.write("<br>");
+document.write("<br>");
+
+/*creo variables*/
+var baserectangulo;
+var alturarectangulo;
+
+var radio;
+
+var diagonalmayor;
+var diagonalmenor;
+var ladorombo;
+
+/*pido datos*/
+baserectangulo = prompt('Dame la base del rectángulo:','');
+alturarectangulo = prompt('Dame la altura del rectángulo:','');
+
+radio = prompt('Dame el radio del círculo:','');
+
+diagonalmayor = prompt('Dame la diagonal mayor del rombo:','');
+diagonalmenor = prompt('Dame la diagonal menor del rombo:','');
+ladorombo = prompt('Dame el lado del rombo:','');
+
+/*convierto valores*/
+baserectangulo = parseInt(baserectangulo);
+alturarectangulo = parseInt(alturarectangulo);
+
+radio = parseInt(radio);
+
+diagonalmayor = parseInt(diagonalmayor);
+diagonalmenor = parseInt(diagonalmenor);
+ladorombo = parseInt(ladorombo);
+
+/*operaciones*/
+
+/*rectángulo*/
+var arearectangulo = baserectangulo * alturarectangulo;
+var perimetrorectangulo = (2 * baserectangulo) + (2 * alturarectangulo);
+
+/*círculo*/
+var areacirculo = 3.1416 * (radio * radio);
+var perimetrocirculo = 2 * 3.1416 * radio;
+
+/*rombo*/
+var arearombo = (diagonalmayor * diagonalmenor) / 2;
+var perimetrorombo = ladorombo * 4;
+
+/*resultados*/
+
+document.write("Área del rectángulo: ");
+document.write(arearectangulo);
+
+document.write("<br>");
+document.write("Perímetro del rectángulo: ");
+document.write(perimetrorectangulo);
+
+document.write("<br>");
+document.write("<br>");
+
+document.write("Área del círculo: ");
+document.write(areacirculo);
+
+document.write("<br>");
+document.write("Perímetro del círculo: ");
+document.write(perimetrocirculo);
+
+document.write("<br>");
+document.write("<br>");
+
+document.write("Área del rombo: ");
+document.write(arearombo);
+
+document.write("<br>");
+document.write("Perímetro del rombo: ");
+document.write(perimetrorombo);
+
+</script>
